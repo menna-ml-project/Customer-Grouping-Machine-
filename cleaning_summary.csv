@@ -1,0 +1,6 @@
+Stage,Rows
+Original rows,1033424
+After exact duplicate removal,1021653
+After required missing-value removal,785224
+After cancellation removal,767165
+After non-positive quantity/price removal,767097
